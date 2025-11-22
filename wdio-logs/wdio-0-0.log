@@ -1,11 +1,11 @@
-2025-11-15T03:26:00.835Z INFO @wdio/local-runner: Run worker command: run
-2025-11-15T03:26:01.154Z INFO @wdio/utils: Connecting to existing driver at http://127.0.0.1:52169/
-2025-11-15T03:26:11.738Z ERROR @wdio/utils:shim: TypeError: Cannot read properties of undefined (reading 'set')
-    at Object.before (C:\Users\Karl.Mazi\Documents\Appium\codeset\tut\webdriverio-appium\config\wdio.conf.js:360:31)
-    at <anonymous> (C:\Users\Karl.Mazi\Documents\Appium\codeset\tut\webdriverio-appium\node_modules\@wdio\utils\build\index.js:941:22)
+2025-11-22T13:17:40.192Z INFO @wdio/local-runner: Run worker command: run
+2025-11-22T13:17:40.321Z INFO @wdio/utils: Connecting to existing driver at http://127.0.0.1:52003/
+2025-11-22T13:17:44.884Z ERROR @wdio/utils:shim: TypeError: Cannot read properties of undefined (reading 'set')
+    at Object.before (/Users/bigmazi/Desktop/Code/NoteApp/noteAppTests/config/wdio.conf.js:360:31)
+    at <anonymous> (/Users/bigmazi/Desktop/Code/NoteApp/noteAppTests/node_modules/@wdio/utils/build/index.js:941:22)
     at new Promise (<anonymous>)
-    at <anonymous> (C:\Users\Karl.Mazi\Documents\Appium\codeset\tut\webdriverio-appium\node_modules\@wdio\utils\build\index.js:938:45)
+    at <anonymous> (/Users/bigmazi/Desktop/Code/NoteApp/noteAppTests/node_modules/@wdio/utils/build/index.js:938:45)
     at Array.map (<anonymous>)
-    at executeHooksWithArgs (C:\Users\Karl.Mazi\Documents\Appium\codeset\tut\webdriverio-appium\node_modules\@wdio\utils\build\index.js:938:31)
-    at Runner.run (file:///C:/Users/Karl.Mazi/Documents/Appium/codeset/tut/webdriverio-appium/node_modules/@wdio/runner/build/index.js:711:11)
-    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at executeHooksWithArgs (/Users/bigmazi/Desktop/Code/NoteApp/noteAppTests/node_modules/@wdio/utils/build/index.js:938:31)
+    at Runner.run (file:///Users/bigmazi/Desktop/Code/NoteApp/noteAppTests/node_modules/@wdio/runner/build/index.js:711:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

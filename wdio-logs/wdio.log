@@ -1,17 +1,15 @@
-2025-11-15T03:25:57.061Z INFO @wdio/shared-store-service: Started shared server on port 52168
-2025-11-15T03:25:59.670Z INFO @wdio/xvfb: XvfbManager.init() called
-2025-11-15T03:25:59.670Z INFO @wdio/xvfb: Xvfb not needed on current platform
-2025-11-15T03:25:59.670Z INFO @wdio/xvfb: XvfbManager.init() called
-2025-11-15T03:25:59.671Z INFO @wdio/xvfb: Xvfb not needed on current platform
-2025-11-15T03:25:59.683Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
-2025-11-15T03:25:59.683Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
-2025-11-15T03:25:59.684Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
-2025-11-15T03:25:59.704Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
-2025-11-15T03:25:59.704Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
-2025-11-15T03:25:59.704Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
-2025-11-15T03:27:40.240Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
-2025-11-15T03:27:40.240Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
-2025-11-15T03:27:40.240Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
-2025-11-15T03:27:46.374Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
-2025-11-15T03:27:46.374Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
-2025-11-15T03:27:46.374Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
+2025-11-22T13:17:38.391Z INFO @wdio/shared-store-service: Started shared server on port 52002
+2025-11-22T13:17:39.530Z INFO @wdio/xvfb: XvfbManager.init() called
+2025-11-22T13:17:39.530Z INFO @wdio/xvfb: Xvfb not needed on current platform
+2025-11-22T13:17:39.628Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
+2025-11-22T13:17:39.628Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
+2025-11-22T13:17:39.628Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
+2025-11-22T13:18:00.026Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
+2025-11-22T13:18:00.026Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
+2025-11-22T13:18:00.026Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
+2025-11-22T13:18:15.357Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
+2025-11-22T13:18:15.357Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
+2025-11-22T13:18:15.357Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork
+2025-11-22T13:19:12.739Z INFO @wdio/xvfb:ProcessFactory: xvfb-run not found, falling back to regular fork
+2025-11-22T13:19:12.739Z INFO @wdio/xvfb:ProcessFactory: ProcessFactory: shouldRun=false, isAvailable=false
+2025-11-22T13:19:12.739Z INFO @wdio/xvfb:ProcessFactory: Creating worker process with regular fork

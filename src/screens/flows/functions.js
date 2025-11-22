@@ -1,5 +1,6 @@
-const { AddNoteScreen, NoteScreen, DeleteNotePopup, NoteListNav } =
+const { AddNoteScreen, NoteScreen, NoteListScreen, DeleteNotePopup, NoteListNav } =
   require('../add-note.screen');
+
 const log = require('../utils/logger');
 const { scrollToEdge, androidScrollToText } = require('../utils/gestures'); // adjust path
 
@@ -25,15 +26,14 @@ class EditNoteScreen {
         await AddNoteScreen.openTextNote();
         await NoteScreen.type(NoteScreen.TitleField, title);
         await NoteScreen.type(NoteScreen.NoteField, note);
-        await driver.pause(2000);
-        await driver.back();
-        await driver.pause(2000);
-        await driver.back();
-      
 
-        
+        await driver.pause(2000);
         await NoteScreen.waitAndClick(NoteScreen.SavenoteBtn);
+        
+       await NoteScreen.EditNoteBtn.waitForDisplayed({ timeout: 5000 });
+
         log.success(`Note "${title}" added and saved`);
+
 
     }
 

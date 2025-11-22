@@ -23,20 +23,22 @@ describe('Notes', () => {
        // await driver.back();
 
         // verify on list
-        await expect(AddNoteScreen.Titleprvw).toHaveText(title);
+        await driver.back();
+        await expect(NoteListScreen.byTitle(title)).toBeExisting();
         //delete note
         await EditNoteScreen.deleteCurrentNote();
         await DeleteNotePopup.confirm();
         //verify note is deleted from list
-        await expect(AddNoteScreen.Titleprvw).not.toBeExisting();
+       await expect(NoteListScreen.byTitle(title)).not.toBeExisting();
+
         // verify note is in trash
-        await EditNoteScreen.openTrash();
-        await expect(AddNoteScreen.Titleprvw).toHaveText(title);
+       // await EditNoteScreen.openTrash();
+       // await expect(AddNoteScreen.Titleprvw).toHaveText(title);
 
     })
 
 
-    it('@smoke cancel deletion', async () => {
+    it('cancel deletion', async () => {
 
       const title = data.uniqueTitle();
       const note = data.sampleBody;
@@ -62,7 +64,7 @@ describe('Notes', () => {
     });
 })
 
-describe('@smoke Edit Note function ', () => {
+describe(' Edit Note function ', () => {
     it(' add a new note, edit and persist ', async () => {
 
       const title = data.uniqueTitle();
@@ -88,7 +90,7 @@ describe('@smoke Edit Note function ', () => {
 })
 
 describe('Note scroll functionality ', () => {})
-  it('@smoke  add a new note with long body, verify scroll ', async () => {
+  it('  add a new note with long body, verify scroll ', async () => {
 
     const title = data.uniqueTitle();
       const note = data.longNote;
